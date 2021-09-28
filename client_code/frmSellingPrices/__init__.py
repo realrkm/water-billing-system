@@ -93,6 +93,7 @@ class frmSellingPrices(frmSellingPricesTemplate):
       value9 = self.text_box_9.text
       value10 = self.text_box_10.text     
       
-      anvil.server.call_s('save_billing_rates',value1,value2, value3, value4, value5, value6, value7, value8, value9, value10)     
+      anvil.server.call_s("save_billing_rates", value1)
+      #anvil.server.call_s("save_billing_rates", value1, value2, value3, value4, value5, value6, value7, value8, value9, value10)     
       Notification("Data Updated Successfully", title="Success", style = "success",timeout=1).show() 
       self.btnClose_click()
