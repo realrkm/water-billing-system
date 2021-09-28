@@ -44,9 +44,6 @@ db_schema:
     - name: 10000Ltrs
       admin_ui: {width: 200}
       type: number
-    - name: created
-      admin_ui: {width: 200}
-      type: datetime
   tbl_sales:
     title: tbl_sales
     client: none

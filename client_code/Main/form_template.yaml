@@ -34,12 +34,12 @@ components:
   components:
   - type: Button
     properties: {role: primary-color, align: full, tooltip: '', border: '', enabled: true,
-      foreground: 'theme:White', visible: true, text: 1) Billing Rates, font_size: null,
+      foreground: 'theme:White', visible: true, text: 1) Set Selling Prices, font_size: null,
       font: '', spacing_above: small, icon_align: left, spacing_below: small, italic: false,
       background: '', bold: false, underline: false, icon: ''}
-    name: btnRates
+    name: btnSellingPrices
     layout_properties: {grid_position: 'NLNTJR,WRQNJB'}
-    event_bindings: {click: btnRates_click}
+    event_bindings: {click: btnSellingPrices_click}
   - type: Button
     properties: {role: primary-color, align: full, tooltip: '', border: '', enabled: true,
       foreground: 'theme:White', visible: true, text: 2) Enter Sales, font_size: null,

@@ -4,7 +4,7 @@ import anvil.server
 import anvil.tables as tables
 import anvil.tables.query as q
 from anvil.tables import app_tables
-from ..frmBillingrates import frmBillingrates
+from ..frmSellingPrices import frmSellingPrices
 from ..frmSales import frmSales
 
 class Main(MainTemplate):
@@ -17,8 +17,8 @@ class Main(MainTemplate):
   def refresh(self, **event_args):
     self.set_event_handler("x-refresh", self.refresh)
     
-  def btnRates_click(self, **event_args):
-    alert(content=frmBillingrates(), buttons=[], dismissible=False,large=True)
+  def btnSellingPrices_click(self, **event_args):
+    alert(content=frmSellingPrices(), buttons=[], dismissible=False,large=True)
     self.refresh()
     
   def btnSales_click(self, **event_args):
