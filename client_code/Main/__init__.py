@@ -1,5 +1,11 @@
 from ._anvil_designer import MainTemplate
 from anvil import *
+import anvil.server
+import anvil.tables as tables
+import anvil.tables.query as q
+from anvil.tables import app_tables
+from ..frmBillingrates import frmBillingrates
+from ..frmSales import frmSales
 
 class Main(MainTemplate):
   def __init__(self, **properties):
@@ -7,3 +13,22 @@ class Main(MainTemplate):
     self.init_components(**properties)
 
     # Any code you write here will run when the form opens.
+
+  def refresh(self, **event_args):
+    self.set_event_handler("x-refresh", self.refresh)
+    
+  def btnRates_click(self, **event_args):
+    alert(content=frmBillingrates(), buttons=[], dismissible=False,large=True)
+    self.refresh()
+    
+  def btnSales_click(self, **event_args):
+    alert(content=frmSales(), buttons=[], dismissible=False,large=True)
+    self.refresh()
+   
+  def btnReports_click(self, **event_args):
+    """This method is called when the button is clicked"""
+    pass
+
+
+
+

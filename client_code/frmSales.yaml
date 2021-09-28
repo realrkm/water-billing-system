@@ -1,0 +1,132 @@
+components:
+- type: Label
+  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+    visible: true, text: Date, font_size: 16, font: '', spacing_above: small, icon_align: left,
+    spacing_below: small, italic: false, background: 'theme:Black', bold: false, underline: false,
+    icon: ''}
+  name: lblDate
+  layout_properties:
+    col_widths: {}
+    grid_position: LHCOMC,NYYFSW
+- type: DatePicker
+  properties: {role: null, align: left, max_date: '', pick_time: false, tooltip: '',
+    placeholder: '', border: '', enabled: true, foreground: '', visible: true, font_size: null,
+    font: '', spacing_above: small, spacing_below: small, italic: false, date: '',
+    min_date: '', background: '', bold: false, underline: false, format: '%d-%m-%Y'}
+  name: date_picker_1
+  layout_properties: {grid_position: 'LHCOMC,GWRMWR'}
+- type: ColumnPanel
+  properties: {col_widths: '{}'}
+  name: column_panel_1
+  layout_properties: {grid_position: 'WMNOTV,AQILOH'}
+  components:
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+      visible: true, text: Liters, font_size: 16, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+      bold: false, underline: false, icon: ''}
+    name: lbl1
+    layout_properties: {grid_position: 'NPOTTU,CGBYLS'}
+- type: DropDown
+  properties:
+    role: null
+    align: full
+    tooltip: ''
+    placeholder: Select Quantity In Ltrs
+    border: ''
+    enabled: true
+    foreground: ''
+    items: []
+    visible: true
+    font_size: null
+    font: ''
+    spacing_above: small
+    spacing_below: small
+    italic: false
+    background: ''
+    bold: false
+    underline: false
+    include_placeholder: true
+  name: drop_down_1
+  layout_properties: {grid_position: 'WMNOTV,NFYXJU'}
+- type: Label
+  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+    visible: true, text: Amount, font_size: 16, font: '', spacing_above: small, icon_align: left,
+    spacing_below: small, italic: false, background: 'theme:Black', bold: false, underline: false,
+    icon: ''}
+  name: lbl3
+  layout_properties:
+    col_widths: {}
+    grid_position: XTWAJP,TVXXYD
+- type: TextBox
+  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+    border: '', enabled: false, foreground: '', visible: true, text: '', font_size: 16,
+    font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+    background: '', bold: false, underline: false}
+  name: text_box_3
+  layout_properties:
+    col_widths: {}
+    grid_position: XTWAJP,KKTWRU
+- type: Label
+  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+    visible: true, text: Quantity Sold, font_size: 16, font: '', spacing_above: small,
+    icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+    bold: false, underline: false, icon: ''}
+  name: lbl5
+  layout_properties:
+    col_widths: {}
+    grid_position: QSWWQB,MPIVOJ
+- type: TextBox
+  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: 16,
+    font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+    background: '', bold: false, underline: false}
+  name: text_box_5
+  layout_properties:
+    col_widths: {}
+    grid_position: QSWWQB,LHQTNP
+- type: Label
+  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+    visible: true, text: 'Total ', font_size: 16, font: '', spacing_above: small,
+    icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+    bold: false, underline: false, icon: ''}
+  name: lbl5_copy
+  layout_properties:
+    col_widths: {}
+    grid_position: ZUSLXA,NMUNLV
+- type: TextBox
+  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+    border: '', enabled: false, foreground: '', visible: true, text: '', font_size: 16,
+    font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+    background: '', bold: false, underline: false}
+  name: text_box_5_copy
+  layout_properties:
+    col_widths: {}
+    grid_position: ZUSLXA,JJDYZP
+- type: Button
+  properties: {role: primary-color, align: full, tooltip: '', border: '', enabled: true,
+    foreground: '', visible: true, text: Save And New, font_size: null, font: '',
+    spacing_above: small, icon_align: left, spacing_below: small, italic: false, background: '',
+    bold: false, underline: false, icon: ''}
+  name: btnSaveAndNew
+  layout_properties: {grid_position: 'KTCBFE,CGFQAT'}
+- type: Button
+  properties: {role: primary-color, align: full, tooltip: '', border: '', enabled: true,
+    foreground: '', visible: true, text: Edit, font_size: null, font: '', spacing_above: small,
+    icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+    underline: false, icon: ''}
+  name: btnEdit
+  layout_properties:
+    col_widths: {}
+    grid_position: KTCBFE,JJQZXZ
+- type: Button
+  properties: {role: primary-color, align: full, tooltip: '', border: '', enabled: true,
+    foreground: '', visible: true, text: Close, font_size: null, font: '', spacing_above: small,
+    icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+    underline: false, icon: ''}
+  name: btnClose
+  layout_properties: {grid_position: 'KTCBFE,ORYORL'}
+  event_bindings: {click: btnClose_click}
+container:
+  type: ColumnPanel
+  properties: {col_widths: '{}'}

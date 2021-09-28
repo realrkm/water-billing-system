@@ -1,9 +1,70 @@
-services: []
+services:
+- source: /runtime/services/tables.yml
+  client_config: {}
+  server_config: {auto_create_missing_columns: false}
+startup: {type: form, module: Main}
 package_name: Water_Billing_System
 allow_embedding: false
 name: Water Billing System
 runtime_options: {version: 2, client_version: '3', server_version: python3-sandbox}
 metadata: {}
-startup_form: Main
-db_schema: {}
+db_schema:
+  tblbillingrates:
+    title: tblBillingRates
+    client: none
+    server: full
+    columns:
+    - name: 2Ltrs
+      admin_ui: {width: 200}
+      type: number
+    - name: 5Ltrs
+      admin_ui: {width: 200}
+      type: number
+    - name: 10Ltrs
+      admin_ui: {width: 200}
+      type: number
+    - name: 20Ltrs
+      admin_ui: {width: 200}
+      type: number
+    - name: 25Ltrs
+      admin_ui: {width: 200}
+      type: number
+    - name: 30Ltrs
+      admin_ui: {width: 200}
+      type: number
+    - name: 100Ltrs
+      admin_ui: {width: 200}
+      type: number
+    - name: 310Ltrs
+      admin_ui: {width: 200}
+      type: number
+    - name: 5000Ltrs
+      admin_ui: {width: 200}
+      type: number
+    - name: 10000Ltrs
+      admin_ui: {width: 200}
+      type: number
+    - name: created
+      admin_ui: {width: 200}
+      type: datetime
+  tblsales:
+    title: tblSales
+    client: none
+    server: full
+    columns:
+    - name: SaleDate
+      admin_ui: {width: 200}
+      type: date
+    - name: Liters
+      admin_ui: {width: 200}
+      type: string
+    - name: Amount
+      admin_ui: {width: 200}
+      type: number
+    - name: Sold
+      admin_ui: {width: 200}
+      type: number
+    - name: Total
+      admin_ui: {width: 200}
+      type: number
 renamed: true
