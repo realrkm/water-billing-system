@@ -9,8 +9,8 @@ name: Water Billing System
 runtime_options: {version: 2, client_version: '3', server_version: python3-sandbox}
 metadata: {}
 db_schema:
-  tblbillingrates:
-    title: tblBillingRates
+  tbl_billingrates:
+    title: tbl_billingrates
     client: none
     server: full
     columns:
@@ -47,8 +47,8 @@ db_schema:
     - name: created
       admin_ui: {width: 200}
       type: datetime
-  tblsales:
-    title: tblSales
+  tbl_sales:
+    title: tbl_sales
     client: none
     server: full
     columns:
