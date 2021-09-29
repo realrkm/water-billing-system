@@ -11,37 +11,13 @@ metadata: {}
 db_schema:
   tbl_billingrates:
     title: tbl_billingrates
-    client: full
+    client: none
     server: full
     columns:
     - name: Ltrs2
       admin_ui: {width: 200}
       type: number
-    - name: Ltrs5
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs10
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs20
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs25
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs30
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs100
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs310
-      admin_ui: {width: 200}
-      type: number
     - name: Ltrs5000
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs10000
       admin_ui: {width: 200}
       type: number
   tbl_sales:
