@@ -25,7 +25,7 @@ class frmSales(frmSalesTemplate):
       self.label_messages.font_size = 18
       self.refresh()
     
-    elif self.drop_down_1.selected_value is None:
+    elif self.drop_down_1.selected_value is not None:
       self.label_messages.text = "Sorry, please select liters to continue."
       self.label_messages.foreground = "Red"
       self.label_messages.font_size = 18
@@ -40,8 +40,8 @@ class frmSales(frmSalesTemplate):
     else:
       self.label_messages.text = ""
       
-      value1 = self.date_picker_1.text
-      value2 = self.drop_down_1.text
+      value1 = self.date_picker_1.date
+      value2 = self.drop_down_1.selected_value
       value3 = self.text_box_sold.text
       
       anvil.server.call_s("save_sale", value1, value2, value3)
