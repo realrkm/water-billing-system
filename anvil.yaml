@@ -11,7 +11,7 @@ metadata: {}
 db_schema:
   tbl_billingrates:
     title: tbl_billingrates
-    client: none
+    client: full
     server: full
     columns:
     - name: 2Ltrs

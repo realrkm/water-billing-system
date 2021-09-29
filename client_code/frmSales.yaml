@@ -63,7 +63,7 @@ components:
     border: '', enabled: false, foreground: '', visible: true, text: '', font_size: 16,
     font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
     background: '', bold: false, underline: false}
-  name: text_box_3
+  name: text_box_amount
   layout_properties:
     col_widths: {}
     grid_position: XTWAJP,KKTWRU
@@ -81,7 +81,7 @@ components:
     border: '', enabled: true, foreground: '', visible: true, text: '', font_size: 16,
     font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
     background: '', bold: false, underline: false}
-  name: text_box_5
+  name: text_box_sold
   layout_properties:
     col_widths: {}
     grid_position: QSWWQB,LHQTNP
@@ -99,7 +99,7 @@ components:
     border: '', enabled: false, foreground: '', visible: true, text: '', font_size: 16,
     font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
     background: '', bold: false, underline: false}
-  name: text_box_5_copy
+  name: text_box_total
   layout_properties:
     col_widths: {}
     grid_position: ZUSLXA,JJDYZP
@@ -110,6 +110,7 @@ components:
     bold: false, underline: false, icon: ''}
   name: btnSaveAndNew
   layout_properties: {grid_position: 'KTCBFE,CGFQAT'}
+  event_bindings: {click: btnSaveAndNew_click}
 - type: Button
   properties: {role: primary-color, align: full, tooltip: '', border: '', enabled: true,
     foreground: '', visible: true, text: Edit, font_size: null, font: '', spacing_above: small,
@@ -127,6 +128,15 @@ components:
   name: btnClose
   layout_properties: {grid_position: 'KTCBFE,ORYORL'}
   event_bindings: {click: btnClose_click}
+- type: Label
+  properties: {role: text, align: center, tooltip: '', border: '', foreground: 'theme:White',
+    visible: true, text: '', font_size: 14, font: '', spacing_above: small, icon_align: left,
+    spacing_below: small, italic: false, background: '', bold: false, underline: false,
+    icon: ''}
+  name: label_messages
+  layout_properties:
+    col_widths: {}
+    grid_position: LEUHHG,HUSAMZ
 container:
   type: ColumnPanel
   properties: {col_widths: '{}'}
