@@ -14,34 +14,34 @@ db_schema:
     client: full
     server: full
     columns:
-    - name: 2Ltrs
+    - name: Ltrs2
       admin_ui: {width: 200}
       type: number
-    - name: 5Ltrs
+    - name: Ltrs5
       admin_ui: {width: 200}
       type: number
-    - name: 10Ltrs
+    - name: Ltrs10
       admin_ui: {width: 200}
       type: number
-    - name: 20Ltrs
+    - name: Ltrs20
       admin_ui: {width: 200}
       type: number
-    - name: 25Ltrs
+    - name: Ltrs25
       admin_ui: {width: 200}
       type: number
-    - name: 30Ltrs
+    - name: Ltrs30
       admin_ui: {width: 200}
       type: number
-    - name: 100Ltrs
+    - name: Ltrs100
       admin_ui: {width: 200}
       type: number
-    - name: 310Ltrs
+    - name: Ltrs310
       admin_ui: {width: 200}
       type: number
-    - name: 5000Ltrs
+    - name: Ltrs5000
       admin_ui: {width: 200}
       type: number
-    - name: 10000Ltrs
+    - name: Ltrs10000
       admin_ui: {width: 200}
       type: number
   tbl_sales:
