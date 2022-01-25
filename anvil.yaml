@@ -8,6 +8,9 @@ allow_embedding: false
 name: Water Billing System
 runtime_options: {version: 2, client_version: '3', server_version: python3-sandbox}
 metadata: {}
+native_deps: {head_html: "<script>\n  function hideBanner(){\n    var childNodes =\
+    \ document.getElementById(\"anvil-header\");\n\tchildNodes.style.display = \"\
+    none\";\n  }\n</script>"}
 db_schema:
   tbl_billingrates:
     title: tbl_billingrates

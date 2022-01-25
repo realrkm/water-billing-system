@@ -6,6 +6,7 @@ import anvil.tables.query as q
 from anvil.tables import app_tables
 from ..frmSellingPrices import frmSellingPrices
 from ..frmSales import frmSales
+import anvil.js
 
 class Main(MainTemplate):
   def __init__(self, **properties):
@@ -13,6 +14,7 @@ class Main(MainTemplate):
     self.init_components(**properties)
 
     # Any code you write here will run when the form opens.
+    anvil.js.call('hideBanner')
 
   def refresh(self, **event_args):
     self.set_event_handler("x-refresh", self.refresh)
