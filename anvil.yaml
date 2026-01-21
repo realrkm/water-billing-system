@@ -1,70 +1,69 @@
-services:
-- source: /runtime/services/tables.yml
-  client_config: {}
-  server_config: {auto_create_missing_columns: false}
-startup: {type: form, module: Main}
-package_name: Water_Billing_System
 allow_embedding: false
-name: Water Billing System
-runtime_options: {version: 2, client_version: '3', server_version: python3-sandbox}
-metadata: {}
-native_deps: {head_html: "<script>\n  function hideBanner(){\n    var childNodes =\
-    \ document.getElementById(\"anvil-header\");\n\tchildNodes.style.display = \"\
-    none\";\n  }\n</script>"}
 db_schema:
   tbl_billingrates:
+    client: none
+    columns:
+    - admin_ui: {width: 200}
+      name: Ltrs2
+      type: number
+    - admin_ui: {width: 200}
+      name: Ltrs5
+      type: number
+    - admin_ui: {width: 200}
+      name: Ltrs10
+      type: number
+    - admin_ui: {width: 200}
+      name: Ltrs20
+      type: number
+    - admin_ui: {width: 200}
+      name: Ltrs25
+      type: number
+    - admin_ui: {width: 200}
+      name: Ltrs30
+      type: number
+    - admin_ui: {width: 200}
+      name: Ltrs100
+      type: number
+    - admin_ui: {width: 200}
+      name: Ltrs310
+      type: number
+    - admin_ui: {width: 200}
+      name: Ltrs5000
+      type: number
+    - admin_ui: {width: 200}
+      name: Ltrs10000
+      type: number
+    server: full
     title: tbl_billingrates
-    client: none
-    server: full
-    columns:
-    - name: Ltrs2
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs5
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs10
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs20
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs25
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs30
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs100
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs310
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs5000
-      admin_ui: {width: 200}
-      type: number
-    - name: Ltrs10000
-      admin_ui: {width: 200}
-      type: number
   tbl_sales:
-    title: tbl_sales
     client: none
-    server: full
     columns:
-    - name: SaleDate
-      admin_ui: {width: 200}
+    - admin_ui: {width: 200}
+      name: SaleDate
       type: date
-    - name: Liters
-      admin_ui: {width: 200}
+    - admin_ui: {width: 200}
+      name: Liters
       type: string
-    - name: Amount
-      admin_ui: {width: 200}
+    - admin_ui: {width: 200}
+      name: Amount
       type: number
-    - name: Sold
-      admin_ui: {width: 200}
+    - admin_ui: {width: 200}
+      name: Sold
       type: number
-    - name: Total
-      admin_ui: {width: 200}
+    - admin_ui: {width: 200}
+      name: Total
       type: number
+    server: full
+    title: tbl_sales
+metadata: {}
+name: Water Billing System
+native_deps:
+  head_html: "<script>\n  function hideBanner(){\n    var childNodes = document.getElementById(\"anvil-header\");\n\tchildNodes.style.display = \"none\";\n  }\n</script>"
+package_name: Water_Billing_System
 renamed: true
+runtime_options: {client_version: '3', server_spec: null, server_version: python3-sandbox, version: 2}
+services:
+- client_config: {}
+  server_config: {auto_create_missing_columns: false}
+  source: /runtime/services/tables.yml
+startup: {module: Main, type: form}

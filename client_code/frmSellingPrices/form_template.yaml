@@ -1,225 +1,153 @@
-container:
-  type: ColumnPanel
-  properties: {col_widths: '{}'}
 components:
-- type: ColumnPanel
-  properties: {col_widths: '{}'}
-  name: column_panel_1
-  layout_properties: {grid_position: 'WMNOTV,AQILOH'}
-  components:
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: 2 Ltrs, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
+- components:
+  - layout_properties: {grid_position: 'NPOTTU,CGBYLS'}
     name: lbl1
-    layout_properties: {grid_position: 'NPOTTU,CGBYLS'}
-- type: TextBox
-  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: Enter selling price,
-    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-    font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-    background: '', bold: false, underline: false}
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 2 Ltrs, tooltip: '', underline: false, visible: true}
+    type: Label
+  layout_properties: {grid_position: 'WMNOTV,AQILOH'}
+  name: column_panel_1
+  properties: {col_widths: '{}'}
+  type: ColumnPanel
+- layout_properties: {grid_position: 'WMNOTV,EKSPKI'}
   name: text_box_1
-  layout_properties: {grid_position: 'WMNOTV,EKSPKI'}
-- type: Label
-  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-    visible: true, text: 5 Ltrs, font_size: 16, font: '', spacing_above: small, icon_align: left,
-    spacing_below: small, italic: false, background: 'theme:Black', bold: false, underline: false,
-    icon: ''}
-  name: lbl2
-  layout_properties:
+  properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: Enter selling price, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+  type: TextBox
+- layout_properties:
     col_widths: {}
     grid_position: HJWUJS,HRCEFS
-- type: TextBox
-  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: Enter selling price,
-    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-    font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-    background: '', bold: false, underline: false}
-  name: text_box_2
-  layout_properties:
+  name: lbl2
+  properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 5 Ltrs, tooltip: '', underline: false, visible: true}
+  type: Label
+- layout_properties:
     col_widths: {}
     grid_position: HJWUJS,RHWJYL
-- type: Label
-  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-    visible: true, text: 10 Ltrs, font_size: 16, font: '', spacing_above: small, icon_align: left,
-    spacing_below: small, italic: false, background: 'theme:Black', bold: false, underline: false,
-    icon: ''}
-  name: lbl3
-  layout_properties:
+  name: text_box_2
+  properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: Enter selling price, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+  type: TextBox
+- layout_properties:
     col_widths: {}
     grid_position: XTWAJP,TVXXYD
-- type: TextBox
-  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: Enter selling price,
-    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-    font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-    background: '', bold: false, underline: false}
-  name: text_box_3
-  layout_properties:
+  name: lbl3
+  properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 10 Ltrs, tooltip: '', underline: false, visible: true}
+  type: Label
+- layout_properties:
     col_widths: {}
     grid_position: XTWAJP,KKTWRU
-- type: Label
-  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-    visible: true, text: 20 Ltrs, font_size: 16, font: '', spacing_above: small, icon_align: left,
-    spacing_below: small, italic: false, background: 'theme:Black', bold: false, underline: false,
-    icon: ''}
-  name: lbl4
-  layout_properties:
+  name: text_box_3
+  properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: Enter selling price, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+  type: TextBox
+- layout_properties:
     col_widths: {}
     grid_position: VFSVHQ,ZLQXMD
-- type: TextBox
-  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: Enter selling price,
-    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-    font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-    background: '', bold: false, underline: false}
-  name: text_box_4
-  layout_properties:
+  name: lbl4
+  properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 20 Ltrs, tooltip: '', underline: false, visible: true}
+  type: Label
+- layout_properties:
     col_widths: {}
     grid_position: VFSVHQ,QDEFDP
-- type: Label
-  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-    visible: true, text: 25 Ltrs, font_size: 16, font: '', spacing_above: small, icon_align: left,
-    spacing_below: small, italic: false, background: 'theme:Black', bold: false, underline: false,
-    icon: ''}
-  name: lbl5
-  layout_properties:
+  name: text_box_4
+  properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: Enter selling price, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+  type: TextBox
+- layout_properties:
     col_widths: {}
     grid_position: QSWWQB,MPIVOJ
-- type: TextBox
-  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: Enter selling price,
-    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-    font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-    background: '', bold: false, underline: false}
-  name: text_box_5
-  layout_properties:
+  name: lbl5
+  properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 25 Ltrs, tooltip: '', underline: false, visible: true}
+  type: Label
+- layout_properties:
     col_widths: {}
     grid_position: QSWWQB,LHQTNP
-- type: Label
-  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-    visible: true, text: 30 Ltrs, font_size: 16, font: '', spacing_above: small, icon_align: left,
-    spacing_below: small, italic: false, background: 'theme:Black', bold: false, underline: false,
-    icon: ''}
-  name: lbl6
-  layout_properties:
+  name: text_box_5
+  properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: Enter selling price, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+  type: TextBox
+- layout_properties:
     col_widths: {}
     grid_position: VEYGIJ,ZGZGVL
-- type: TextBox
-  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: Enter selling price,
-    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-    font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-    background: '', bold: false, underline: false}
-  name: text_box_6
-  layout_properties:
+  name: lbl6
+  properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 30 Ltrs, tooltip: '', underline: false, visible: true}
+  type: Label
+- layout_properties:
     col_widths: {}
     grid_position: VEYGIJ,BCSRXT
-- type: Label
-  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-    visible: true, text: 100 Ltrs, font_size: 16, font: '', spacing_above: small,
-    icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-    bold: false, underline: false, icon: ''}
-  name: lbl7
-  layout_properties:
+  name: text_box_6
+  properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: Enter selling price, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+  type: TextBox
+- layout_properties:
     col_widths: {}
     grid_position: KMKXUV,HGYSKW
-- type: TextBox
-  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: Enter selling price,
-    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-    font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-    background: '', bold: false, underline: false}
-  name: text_box_7
+  name: lbl7
+  properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 100 Ltrs, tooltip: '', underline: false, visible: true}
+  type: Label
+- event_bindings: {}
   layout_properties:
     col_widths: {}
     grid_position: KMKXUV,YEZYEQ
-  event_bindings: {}
-- type: Label
-  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-    visible: true, text: 310 Ltrs, font_size: 16, font: '', spacing_above: small,
-    icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-    bold: false, underline: false, icon: ''}
-  name: lbl8
-  layout_properties:
+  name: text_box_7
+  properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: Enter selling price, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+  type: TextBox
+- layout_properties:
     col_widths: {}
     grid_position: EGTDMA,POYCIL
-- type: TextBox
-  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: Enter selling price,
-    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-    font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-    background: '', bold: false, underline: false}
-  name: text_box_8
-  layout_properties:
+  name: lbl8
+  properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 310 Ltrs, tooltip: '', underline: false, visible: true}
+  type: Label
+- layout_properties:
     col_widths: {}
     grid_position: EGTDMA,IRSYZR
-- type: Label
-  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-    visible: true, text: 5000 Ltrs, font_size: 16, font: '', spacing_above: small,
-    icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-    bold: false, underline: false, icon: ''}
-  name: lbl9
-  layout_properties:
+  name: text_box_8
+  properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: Enter selling price, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+  type: TextBox
+- layout_properties:
     col_widths: {}
     grid_position: JAFVDA,ERZQWH
-- type: TextBox
-  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: Enter selling price,
-    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-    font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-    background: '', bold: false, underline: false}
-  name: text_box_9
-  layout_properties:
+  name: lbl9
+  properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 5000 Ltrs, tooltip: '', underline: false, visible: true}
+  type: Label
+- layout_properties:
     col_widths: {}
     grid_position: JAFVDA,LLLLOP
-- type: Label
-  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-    visible: true, text: 10000 Ltrs, font_size: 16, font: '', spacing_above: small,
-    icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-    bold: false, underline: false, icon: ''}
-  name: lbl10
-  layout_properties:
+  name: text_box_9
+  properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: Enter selling price, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+  type: TextBox
+- layout_properties:
     col_widths: {}
     grid_position: BQNMSX,UQBNNG
-- type: TextBox
-  properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: Enter selling price,
-    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-    font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-    background: '', bold: false, underline: false}
-  name: text_box_10
-  layout_properties:
+  name: lbl10
+  properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 10000 Ltrs, tooltip: '', underline: false, visible: true}
+  type: Label
+- layout_properties:
     col_widths: {}
     grid_position: BQNMSX,PCEHQU
-- type: Spacer
-  properties: {height: 32}
+  name: text_box_10
+  properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: Enter selling price, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+  type: TextBox
+- layout_properties: {grid_position: 'RDXUVB,KKIFGV'}
   name: spacer_1
-  layout_properties: {grid_position: 'RDXUVB,KKIFGV'}
-- type: Button
-  properties: {role: primary-color, align: full, tooltip: '', border: '', enabled: true,
-    foreground: '', visible: true, text: Save And New, font_size: null, font: '',
-    spacing_above: small, icon_align: left, spacing_below: small, italic: false, background: '',
-    bold: false, underline: false, icon: ''}
-  name: btnSaveAndNew
+  properties: {height: 32}
+  type: Spacer
+- event_bindings: {click: btnSaveAndNew_click}
   layout_properties: {grid_position: 'KTCBFE,CGFQAT'}
-  event_bindings: {click: btnSaveAndNew_click}
-- type: Button
-  properties: {role: primary-color, align: full, tooltip: '', border: '', enabled: true,
-    foreground: '', visible: true, text: Edit, font_size: null, font: '', spacing_above: small,
-    icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-    underline: false, icon: ''}
-  name: btnEdit
-  layout_properties:
+  name: btnSaveAndNew
+  properties: {align: full, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: primary-color, spacing_above: small, spacing_below: small, text: Save And New, tooltip: '', underline: false, visible: true}
+  type: Button
+- layout_properties:
     col_widths: {}
     grid_position: KTCBFE,TOAVIL
-- type: Button
-  properties: {role: primary-color, align: full, tooltip: '', border: '', enabled: true,
-    foreground: '', visible: true, text: Close, font_size: null, font: '', spacing_above: small,
-    icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-    underline: false, icon: ''}
-  name: btnClose
+  name: btnEdit
+  properties: {align: full, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: primary-color, spacing_above: small, spacing_below: small, text: Edit, tooltip: '', underline: false, visible: true}
+  type: Button
+- event_bindings: {click: btnClose_click}
   layout_properties: {grid_position: 'KTCBFE,ORYORL'}
-  event_bindings: {click: btnClose_click}
-- type: Label
-  properties: {role: text, align: center, tooltip: '', border: '', foreground: 'theme:White',
-    visible: true, text: '', font_size: 14, font: '', spacing_above: small, icon_align: left,
-    spacing_below: small, italic: false, background: '', bold: false, underline: false,
-    icon: ''}
-  name: label_messages
-  layout_properties:
+  name: btnClose
+  properties: {align: full, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: primary-color, spacing_above: small, spacing_below: small, text: Close, tooltip: '', underline: false, visible: true}
+  type: Button
+- layout_properties:
     col_widths: {}
     grid_position: XNIMSU,YVRRLP
+  name: label_messages
+  properties: {align: center, background: '', bold: false, border: '', font: '', font_size: 14, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: text, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+  type: Label
+container:
+  properties: {col_widths: '{}'}
+  type: ColumnPanel
 is_package: true
